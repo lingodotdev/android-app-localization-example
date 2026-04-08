@@ -7,8 +7,13 @@ Demonstrates automated localization for Android `strings.xml` resource files usi
 ## What's inside
 
 - `app/src/main/res/values/strings.xml` - source strings (English)
+- `app/src/main/res/values-en` - symlink to `values/` (see below)
 - `i18n.json` - Lingo.dev CLI configuration
 - `.github/workflows/translate.yml` - GitHub Actions workflow
+
+## Why the symlink?
+
+Android stores default strings in `values/` (no locale suffix), but target locales go in `values-es/`, `values-fr/`, etc. The CLI config uses `values-[locale]/strings.xml` and resolves `[locale]` literally - so it looks for `values-en/strings.xml` as the source. The symlink `values-en -> values` bridges Android's convention with the CLI's pattern.
 
 ## Quick start
 
