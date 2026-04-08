@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- App identity -->
+    <string name="app_name">My App</string>
+
+    <!-- Main screen -->
+    <string name="welcome_title">Welcome back!</string>
+    <string name="search_placeholder">Search…</string>
+
+    <!-- Settings screen -->
+    <string name="settings_title">Settings</string>
+    <string name="logout_button">Log out</string>
+
+    <!-- Empty state -->
+    <string name="empty_state_title">No items yet</string>
+    <string name="empty_state_description">Tap the + button to create your first item.</string>
+
+    <!-- Alerts -->
+    <string name="delete_confirmation">Are you sure you want to delete this item? This action cannot be undone.</string>
+
+    <!-- Plurals -->
+    <plurals name="items_count">
+        <item quantity="one">%d item</item>
+        <item quantity="other">%d items</item>
+    </plurals>
+
+    <!-- String array -->
+    <string-array name="sort_options">
+        <item>Newest first</item>
+        <item>Oldest first</item>
+        <item>Alphabetical</item>
+    </string-array>
+</resources>
