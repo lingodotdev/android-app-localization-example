@@ -28,17 +28,17 @@ This repo ships fully translated; after you edit a string in `values/strings.xml
 
 ## How it works
 
-`values/` has no locale qualifier — in Android that *is* the default language. The CLI recognises the bare `values/` segment as the source locale and appends the target qualifier to it:
+`values/` has no locale qualifier — in Android that _is_ the default language. The CLI recognises the bare `values/` segment as the source locale and appends the target qualifier to it:
 
-| Locale | Resource directory |
-| --- | --- |
-| `en` (source) | `app/src/main/res/values/` |
-| `es` | `app/src/main/res/values-es/` |
-| `fr` | `app/src/main/res/values-fr/` |
-| `de` | `app/src/main/res/values-de/` |
-| `pt-BR` | `app/src/main/res/values-pt-rBR/` |
+| Locale        | Resource directory                |
+| ------------- | --------------------------------- |
+| `en` (source) | `app/src/main/res/values/`        |
+| `es`          | `app/src/main/res/values-es/`     |
+| `fr`          | `app/src/main/res/values-fr/`     |
+| `de`          | `app/src/main/res/values-de/`     |
+| `pt-BR`       | `app/src/main/res/values-pt-rBR/` |
 
-Note the last row: Android resource qualifiers are not BCP-47. A regional locale is spelled `pt-rBR`, not `pt-BR` — a `values-pt-BR/` directory is silently ignored by the build system, so the strings would exist and never load. The CLI emits Android's spelling for you (including the `b+` form for scripted locales, e.g. `values-b+zh+Hans`).
+Note the last row. A locale qualifier is not a raw BCP 47 tag — `values-pt-BR/` is not a valid directory name, the build system ignores it, and the strings would exist without ever loading. Android accepts two spellings instead: the legacy language-region form (`values-pt-rBR/`), and a BCP 47 form prefixed with `b+` (`values-b+pt+BR/`, API 24+). The CLI writes the legacy form whenever it can express the locale and falls back to `b+` when it cannot — scripts, three-letter languages and numeric regions, e.g. `values-b+zh+Hans/` and `values-b+es+419/`.
 
 `<string>`, `<string-array>` and `<plurals>` entries are all translated, keyed by their resource `name`. Format specifiers like `%d` are preserved, resource names and attributes are left alone, entry order is kept, and `translatable="false"` resources are skipped. Comments live in the source file only — they are not copied into the translated resources.
 
