@@ -1,0 +1,20 @@
+{
+  "version": 1,
+  "files": {
+    "app/src/main/res/values-de/strings.xml": {
+      "sha256": "c5ea3a33515cf7de5db8189e6da145d02d993d46d8c1d455f4b5d25d158c6903"
+    },
+    "app/src/main/res/values-es/strings.xml": {
+      "sha256": "b17d37ed5325a4389e37f7f3793b8e5f6bc3aeb6d371d25214b95bad7e5f9911"
+    },
+    "app/src/main/res/values-fr/strings.xml": {
+      "sha256": "9869e06c9313e32773931962bcf124509f6426c88aba84043b97dc72f500c8f7"
+    },
+    "app/src/main/res/values-pt-rBR/strings.xml": {
+      "sha256": "420ab9c0df7f63fa33e24ff75453bd1a747d97f0a38a2d73c753297b398b158f"
+    },
+    "app/src/main/res/values/strings.xml": {
+      "sha256": "18ab843e3e479761f575a4237dd9da7f4e2d5ddec1819c4f781874041c40ed60"
+    }
+  }
+}

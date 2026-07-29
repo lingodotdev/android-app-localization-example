@@ -1,0 +1,15 @@
+{
+  "sourceLocale": "en",
+  "targetLocales": [
+    "es",
+    "fr",
+    "de",
+    "pt-BR"
+  ],
+  "files": [
+    {
+      "pattern": "app/src/main/res/values/strings.xml",
+      "format": "android"
+    }
+  ]
+}
