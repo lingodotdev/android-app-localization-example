@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?><resources>
+    
+    <string name="app_name">My App</string>
+
+    
+    <string name="welcome_title">Bon retour !</string>
+    <string name="search_placeholder">Rechercher…</string>
+
+    
+    <string name="settings_title">Paramètres</string>
+    <string name="logout_button">Se déconnecter</string>
+
+    
+    <string name="empty_state_title">Aucun élément pour l&apos;instant</string>
+    <string name="empty_state_description">Appuyez sur le bouton + pour créer votre premier élément.</string>
+
+    
+    <string name="delete_confirmation">Êtes-vous sûr de vouloir supprimer cet élément ? Cette action est irréversible.</string>
+
+    
+    <plurals name="items_count">
+        <item quantity="one">%d élément</item>
+        <item quantity="other">%d éléments</item>
+    </plurals>
+
+    
+    <string-array name="sort_options">
+        <item>Les plus récents d&apos;abord</item>
+        <item>Les plus anciens d&apos;abord</item>
+        <item>Alphabétique</item>
+    </string-array>
+</resources>
